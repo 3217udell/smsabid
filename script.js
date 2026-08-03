@@ -1,0 +1,1 @@
+const t="Building excellence through precision.";let i=0;function type(){if(i<t.length){typing.textContent+=t[i++];setTimeout(type,55)}}type();
